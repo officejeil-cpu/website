@@ -792,7 +792,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
     finished = true;
     if (svg.unpauseAnimations) svg.unpauseAnimations();
     stage.classList.add('snap');
-    stage.className = 'stage snap drawn placed unit filled s1-on s2-on e12-on s3-on fan-on';
+    stage.className = 'stage snap drawn placed unit filled gas-on s1-on s2-on e12-on s3-on fan-on';
     setTimeout(function () { stage.classList.remove('snap'); }, 80);
     if (window.startLcd) window.startLcd();
     setStep(3);
@@ -816,7 +816,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
       [8700, function () { stage.querySelectorAll('.hwwrap[data-part="5"]').forEach(function (e) { e.classList.add('gone'); }); }],
       [9600, function () { stage.classList.add('unit'); if (window.startLcd) window.startLcd(); }],
       [11000, function () { setStep(1); stage.classList.add('gas-on', 's1-on', 's2-on'); }],
-      [12600, function () { setStep(2); stage.classList.add('sensor-on', 'e12-on'); stage.classList.remove('gas-on'); }],
+      [12600, function () { setStep(2); stage.classList.add('sensor-on', 'e12-on'); }],
       [14200, function () { setStep(3); stage.classList.add('s3-on', 'fan-on'); stage.classList.remove('sensor-on', 'e12-on'); }],
       [16000, function () { stage.classList.add('filled'); stepText.textContent = steps[4]; }],
       [17800, function () { finishStage(); }]
