@@ -350,8 +350,8 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
 .drum-mask { box-shadow: 0 0 0 2.5px #04101f; position: absolute; transform: translate(-50%,-50%); aspect-ratio: 1; border-radius: 50%; overflow: hidden; opacity: 0; transition: opacity 1s ease 2.9s; pointer-events: none; background: radial-gradient(circle, #0b1a30 55%, #071426 100%); }
 .stage.placed .drum-mask { opacity: 1; }
 .drum { position: absolute; inset: 0; transform-style: preserve-3d; --rr: 6.4cqw; animation: none; }
-.drum-img { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 2px #04101f, inset 0 0 6px 3px rgba(4,16,31,.9); background: url(parts/drum_sprite.png) 0 0 / 2900% 100% no-repeat; }
-.stage.unit .drum-img { animation: drumFrames 0.571s steps(28, end) infinite; }
+.drum-img { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 2px #04101f, inset 0 0 6px 3px rgba(4,16,31,.9); background: url(parts/filter_cyl.png) center / 100% 100% no-repeat; }
+.stage.unit .drum-img { animation: none; }
 @keyframes drumFrames { from { background-position: 0% 0; } to { background-position: 100% 0; } }
 .slat { position: absolute; left: 0; top: 50%; width: 100%; height: 1.1cqw; margin-top: -0.55cqw; border-radius: 1cqw; background: linear-gradient(180deg, #e6f4ff 0%, #5fb2f0 45%, #1d5fa8 100%); box-shadow: 0 0 .4cqw rgba(127,211,252,.6); backface-visibility: visible; }
 @keyframes drumSpin { from { transform: rotateX(0deg); } to { transform: rotateX(360deg); } }
