@@ -329,6 +329,8 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
 .aes-green { position: absolute; width: 2.3%; aspect-ratio: 1 / 1; margin: -1.15% 0 0 -1.15%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #3ccf76 0%, #1e9e52 60%, #13703a 100%); box-shadow: inset 0 0 0 1px rgba(0,0,0,.4); z-index: 4; pointer-events: none; opacity: 0; transition: background .25s ease, box-shadow .25s ease, opacity .3s ease; }
 .stage.placed .aes-green { opacity: 1; transition: background .25s ease, box-shadow .25s ease, opacity .6s ease 2.2s; }
 .aes-green.on { background: radial-gradient(circle at 40% 35%, #ffffff 0%, #6bff9f 35%, #22c55e 70%, #15803d 100%); box-shadow: 0 0 1cqw #4ade80, 0 0 2.6cqw rgba(74,222,128,.9); }
+/* 우측 하단 작은 다시보기 버튼 */
+.stage > .replay-mini { position: absolute !important; right: 10px; bottom: 10px; z-index: 20 !important; font-size: 12px; line-height: 1; padding: 6px 10px; background: rgba(255,255,255,.92); color: #14213d; border: 1px solid #14213d; cursor: pointer; margin: 0; }
 .gas-in { position: absolute; inset: 0; border-radius: 50%; z-index: 2; pointer-events: none; overflow: hidden; }
 .gas-in i { position: absolute; width: var(--s); aspect-ratio: 1 / 1; border-radius: 50%; transform: translate(-50%, -50%); opacity: 0; background: radial-gradient(circle, rgba(255,252,220,.9) 0%, rgba(254,240,160,.55) 55%, rgba(254,240,138,0) 100%); }
 .stage.gas-on .gas-in i { animation: gasDotIn .8s ease var(--t) forwards, gasJit var(--jd) ease-in-out calc(var(--t) + .8s) infinite; }
@@ -510,6 +512,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
     <div class="stage-wrap">
       <div class="stage" id="stage" role="img" aria-label="플랫덕트 후드에서 가스가 유입되고, 후드에서 가스를 뽑아 H-100 감지기가 감지하고, 전기 신호가 AES 컨트롤러를 거쳐 배기전용팬을 작동시키는 구조도.">
         <div class="aes-glow" aria-hidden="true"></div>
+        <button type="button" class="replay-mini" id="replayMini" aria-label="다시보기">다시보기</button>
         <img class="bp-bg" src="parts/bp.png" alt="" aria-hidden="true">
         <div class="hwwrap" data-part="0" style="left:68.543%;top:9.528%;--d:0.20s;--hx-160px;--hy:-120px;--hr:-90deg"><svg class="hw" viewBox="0 0 24 24"><rect x="9" y="11" width="6" height="11" rx="1" fill="#b8c4d2" stroke="#34445a" stroke-width=".7"/><polygon points="12,1.5 20.2,6.2 20.2,11.8 12,16.5 3.8,11.8 3.8,6.2" fill="#dfe7f0" stroke="#34445a" stroke-width=".7"/></svg></div>
         <div class="hwwrap" data-part="0" style="left:68.543%;top:9.528%;--d:0.55s;--hx:-160px;--hy:-80px;--hr:90deg"><svg class="hw" viewBox="0 0 24 24"><polygon points="12,2 20.5,7 20.5,17 12,22 3.5,17 3.5,7" fill="#cfd8e3" stroke="#34445a" stroke-width=".7"/><circle cx="12" cy="12" r="5.2" fill="#0b2340" stroke="#8fa0b5" stroke-width=".6"/></svg></div>
@@ -819,7 +822,6 @@ ol.steps li { border-bottom: 1px solid var(--line); }
     stepNo.textContent = '완성';
     stepText.textContent = steps[4] + ' 실제 설치된 AES 시스템입니다.';
     setBtn();
-    loopTimer = setTimeout(play, 4000);
   }
   function buildTimeline() {
     return [
@@ -859,6 +861,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
     else startClock();
   });
   document.getElementById('replay').addEventListener('click', play);
+  document.getElementById('replayMini').addEventListener('click', play);
   document.getElementById('skip').addEventListener('click', finishStage);
   play();
 })();
@@ -883,7 +886,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
   var wrap = document.createElement('div');
   wrap.className = 'drawing';
   Array.prototype.slice.call(st.childNodes).forEach(function (n) {
-    if (n.nodeType === 1 && n.classList && n.classList.contains('bp-bg')) return;
+    if (n.nodeType === 1 && n.classList && (n.classList.contains('bp-bg') || n.classList.contains('replay-mini'))) return;
     wrap.appendChild(n);
   });
   st.appendChild(wrap);
