@@ -325,10 +325,10 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
 .aes-red { position: absolute; width: 2.3%; aspect-ratio: 1 / 1; margin: -1.15% 0 0 -1.15%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #6b2323 0%, #3a0f0f 70%, #240808 100%); box-shadow: inset 0 0 0 1px rgba(0,0,0,.4); z-index: 4; pointer-events: none; opacity: 0; transition: background .25s ease, box-shadow .25s ease, opacity .3s ease; }
 .stage.placed .aes-red { opacity: 1; transition: background .25s ease, box-shadow .25s ease, opacity .6s ease 2.2s; }
 .aes-red.on { background: radial-gradient(circle at 40% 35%, #ffd6d6 0%, #ff3b3b 45%, #c81414 100%); box-shadow: 0 0 .8cqw #ff3b3b, 0 0 1.8cqw rgba(255,59,59,.75); }
-/* AES 초록불: 감지기 1.0ppm 이상이면 켜짐 (평소 꺼진 색) */
-.aes-green { position: absolute; width: 2.3%; aspect-ratio: 1 / 1; margin: -1.15% 0 0 -1.15%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #1d4d2c 0%, #0c2616 70%, #06160c 100%); box-shadow: inset 0 0 0 1px rgba(0,0,0,.4); z-index: 4; pointer-events: none; opacity: 0; transition: background .25s ease, box-shadow .25s ease, opacity .3s ease; }
+/* AES 초록불: 평소 일반 초록색, 감지기 1.0ppm 이상이면 밝게 켜짐 */
+.aes-green { position: absolute; width: 2.3%; aspect-ratio: 1 / 1; margin: -1.15% 0 0 -1.15%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #3ccf76 0%, #1e9e52 60%, #13703a 100%); box-shadow: inset 0 0 0 1px rgba(0,0,0,.4); z-index: 4; pointer-events: none; opacity: 0; transition: background .25s ease, box-shadow .25s ease, opacity .3s ease; }
 .stage.placed .aes-green { opacity: 1; transition: background .25s ease, box-shadow .25s ease, opacity .6s ease 2.2s; }
-.aes-green.on { background: radial-gradient(circle at 40% 35%, #d9ffe6 0%, #22c55e 45%, #15803d 100%); box-shadow: 0 0 .8cqw #22c55e, 0 0 1.8cqw rgba(34,197,94,.75); }
+.aes-green.on { background: radial-gradient(circle at 40% 35%, #ffffff 0%, #6bff9f 35%, #22c55e 70%, #15803d 100%); box-shadow: 0 0 1cqw #4ade80, 0 0 2.6cqw rgba(74,222,128,.9); }
 .gas-in { position: absolute; inset: 0; border-radius: 50%; z-index: 2; pointer-events: none; overflow: hidden; }
 .gas-in i { position: absolute; width: var(--s); aspect-ratio: 1 / 1; border-radius: 50%; transform: translate(-50%, -50%); opacity: 0; background: radial-gradient(circle, rgba(255,252,220,.9) 0%, rgba(254,240,160,.55) 55%, rgba(254,240,138,0) 100%); }
 .stage.gas-on .gas-in i { animation: gasDotIn .8s ease var(--t) forwards, gasJit var(--jd) ease-in-out calc(var(--t) + .8s) infinite; }
