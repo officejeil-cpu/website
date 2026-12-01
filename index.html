@@ -886,6 +886,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
     stage.className = 'stage reset';
     var lb0 = document.getElementById('aesLabel'); if (lb0) lb0.classList.remove('on');
     if (window.stopLcd) window.stopLcd();
+    if (window.resetLcd) window.resetLcd();
     setStep(0);
     timeline = buildTimeline();
     if (reduce) { finishStage(); return; }
@@ -912,6 +913,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
   var timer = null;
   window.startLcd = function () { if (timer) return; timer = setInterval(function () { n = (n + 1) % 201; show(); }, 300); };
   window.stopLcd = function () { clearInterval(timer); timer = null; };
+  window.resetLcd = function () { n = 0; show(); };
 })();
 </script>
 <script>
