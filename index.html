@@ -347,7 +347,7 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
 @keyframes gasDotIn { to { opacity: 1; } }
 /* 팬 기류로 원 안에서 알갱이가 계속 요동침 */
 @keyframes gasJit { 0%, 100% { transform: translate(-50%, -50%); } 35% { transform: translate(calc(-50% + var(--ax)), calc(-50% + var(--ay))); } 70% { transform: translate(calc(-50% + var(--bx)), calc(-50% + var(--by))); } }
-.drum-mask { box-shadow: 0 0 0 2.5px #04101f; position: absolute; transform: translate(-50%,-50%); aspect-ratio: 1; border-radius: 50%; overflow: hidden; opacity: 0; transition: opacity 1s ease 2.9s; pointer-events: none; background: radial-gradient(circle, #0b1a30 55%, #071426 100%); }
+.drum-mask { box-shadow: 0 0 0 2.5px #04101f; position: absolute; transform: translate(-50%,-50%); aspect-ratio: 1; border-radius: 50%; overflow: hidden; opacity: 0; transition: opacity .8s ease 4.9s; pointer-events: none; background: radial-gradient(circle, #0b1a30 55%, #071426 100%); }
 .stage.placed .drum-mask { opacity: 1; }
 .drum { position: absolute; inset: 0; transform-style: preserve-3d; --rr: 6.4cqw; animation: none; }
 .drum-img { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 2px #04101f, inset 0 0 6px 3px rgba(4,16,31,.9); background: url(parts/drum_sprite.png) 0 0 / 2900% 100% no-repeat; }
