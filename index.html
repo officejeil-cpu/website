@@ -1254,7 +1254,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
     var ko0=document.getElementById('introKo'); if(ko0) ko0.textContent='';
     buildQueue();
     var art=document.querySelector('.intro-art');
-    if(art){ art.style.display='none'; void art.offsetWidth; art.style.display=''; }
+    if(art){ var fresh=art.cloneNode(true); fresh.style.display=''; art.parentNode.replaceChild(fresh, art); }
     gesture();
     timer=setTimeout(tick,10200);
   }
