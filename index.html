@@ -1448,7 +1448,6 @@ ol.steps li { border-bottom: 1px solid var(--line); }
     if(st.k==='en') aesEn+=st.ch; else aesKo+=st.ch;
     var el=document.getElementById('aesType');
     if(el){ el.innerHTML=aesEn.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\n/g,'<br>')+(aesKo?'<span class="ko-aes">'+aesKo+'</span>':''); }
-    aesKeySound();
     aesTimer=setTimeout(aesTick, 60+Math.random()*90);
   }
   function aesStart(){
