@@ -1291,8 +1291,13 @@ ol.steps li { border-bottom: 1px solid var(--line); }
   }
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   buildQueue();
+  var artHold=document.querySelector('.intro-art');
+  if(artHold && !reduce){ artHold.style.display='none'; }
   if(reduce){ el.textContent='Automatic Exhaust\nSystem by '; var k0=document.getElementById('introKo'); if(k0) k0.textContent='제일'; return; }
-  timer=setTimeout(tick,10200);
+  if(artHold && !reduce && 'IntersectionObserver' in window){
+    var io2=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ io2.disconnect(); artHold.style.display=''; clearTimeout(timer); idx=0; enText=''; koText=''; timer=setTimeout(tick,10200); } }); },{threshold:0.35});
+    io2.observe(document.querySelector('#patent .intro-main'));
+  } else { timer=setTimeout(tick,10200); }
 })();
 </script>
     <p class="lead" style="margin-top:0">제일 AES는 멸균기 잔류 유독가스 배기시스템으로 특허 등록된 기술입니다. (특허 제10-2803770호, 등록 2025.04.28)</p>
@@ -1515,7 +1520,11 @@ ol.steps li { border-bottom: 1px solid var(--line); }
   document.getElementById('replay').addEventListener('click', play);
   document.getElementById('replayMini').addEventListener('click', play);
   document.getElementById('skip').addEventListener('click', finishStage);
-  play();
+  var aesStage=document.getElementById('stage');
+  if(aesStage && 'IntersectionObserver' in window && !reduce){
+    var io1=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ io1.disconnect(); play(); } }); },{threshold:0.35});
+    io1.observe(aesStage);
+  } else { play(); }
 })();
 </script>
 <script>
