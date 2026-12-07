@@ -1453,6 +1453,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
     if(st.k==='en') aesEn+=st.ch; else aesKo+=st.ch;
     var el=document.getElementById('aesType');
     if(el){ el.innerHTML=aesEn.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\n/g,'<br>')+(aesKo?'<span class="ko-aes">'+aesKo+'</span>':''); }
+    aesKeySound();
     aesTimer=setTimeout(aesTick, 60+Math.random()*90);
   }
   function aesStart(){
@@ -1476,7 +1477,6 @@ ol.steps li { border-bottom: 1px solid var(--line); }
     stepNo.textContent = '완성';
     stepText.textContent = steps[4] + ' 실제 설치된 AES 시스템입니다.';
     setBtn();
-    aesStart();
   }
   function buildTimeline() {
     return [
@@ -1489,7 +1489,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
       [6500, function () { stage.querySelectorAll('.hwwrap[data-part="3"]').forEach(function (e) { e.classList.add('gone'); }); }],
       [7600, function () { stage.querySelectorAll('.hwwrap[data-part="4"]').forEach(function (e) { e.classList.add('gone'); }); }],
       [8700, function () { stage.querySelectorAll('.hwwrap[data-part="5"]').forEach(function (e) { e.classList.add('gone'); }); }],
-      [9600, function () { stage.classList.add('unit'); if (window.startLcd) window.startLcd(); var lb = document.getElementById('aesLabel'); if (lb) { lb.classList.remove('on'); void lb.offsetWidth; lb.classList.add('on'); } }],
+      [9600, function () { stage.classList.add('unit'); if (window.startLcd) window.startLcd(); var lb = document.getElementById('aesLabel'); if (lb) { lb.classList.remove('on'); void lb.offsetWidth; lb.classList.add('on'); } aesStart(); }],
       [11000, function () { setStep(1); stage.classList.add('gas-on', 's1-on', 's2-on'); }],
       [12600, function () { setStep(2); stage.classList.add('sensor-on', 'e12-on'); }],
       [14200, function () { setStep(3); stage.classList.add('s3-on', 'fan-on'); stage.classList.remove('sensor-on', 'e12-on'); }],
