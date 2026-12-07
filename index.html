@@ -471,12 +471,12 @@ ol.steps li { border-bottom: 1px solid var(--line); }
 .unit-frame, .ph { display: none !important; }
 
 /* 멸균안전기술 라벨: 첫 완성 후 돌면서 등장, 이후 좌측 상단에 고정 */
-.label-anchor { position: relative; max-width: 760px; margin: 28px auto 0; }
-.aes-type { position:absolute; left:0; top:-16px; margin:0; color:#14213d; font-family:"Courier New",Courier,monospace; font-size:15px; font-weight:bold; letter-spacing:1px; white-space:pre; line-height:1.35; pointer-events:none; }
+.label-anchor { position: relative; max-width: 760px; margin: 72px auto 0; padding-top: 92px; }
+.aes-type { position:absolute; left:0; top:40px; margin:0; color:#14213d; font-family:"Courier New",Courier,monospace; font-size:15px; font-weight:bold; letter-spacing:1px; white-space:pre; line-height:1.35; pointer-events:none; }
 .aes-type .aes-cur { display:inline-block; width:.6em; animation: aesBlink 1s steps(1) infinite; }
 @keyframes aesBlink { 50% { opacity:0; } }
 .ko-aes { font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif; font-weight:700; }
-.stage-label { position: absolute; left: 0; top: -44px; font-size: 16px; font-weight: 700; letter-spacing: 1.5px; color: #8a6d3b; text-transform: uppercase; opacity: 0; transform-origin: 0 50%; pointer-events: none; }
+.stage-label { position: absolute; left: 0; top: 4px; font-size: 16px; font-weight: 700; letter-spacing: 1.5px; color: #8a6d3b; text-transform: uppercase; opacity: 0; transform-origin: 0 50%; pointer-events: none; }
 .stage-label.on { opacity: 1; animation: labelIn 2.2s cubic-bezier(.2,.8,.2,1) forwards; }
 @keyframes labelIn {
   0%   { opacity: 0; transform: translate(60vw, -120px) rotate(-540deg) scale(4); }
@@ -1442,6 +1442,7 @@ ol.steps li { border-bottom: 1px solid var(--line); }
     var a=aesCtx(); if(a && a.state!=='running') a.resume().catch(function(){});
     aesTimer=setTimeout(aesTick, 300);
   }
+  ['pointerdown','keydown','touchstart','wheel'].forEach(function(ev){ document.addEventListener(ev,function(){ var a=aesCtx(); if(a && a.state!=='running') a.resume().catch(function(){}); },{passive:true}); });
   function aesReset(){ clearTimeout(aesTimer); aesEn=''; aesKo=''; aesIdx=0; var el=document.getElementById('aesType'); if(el) el.innerHTML=''; }
   function finishStage() {
     clearInterval(tick); tick = null;
