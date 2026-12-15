@@ -424,7 +424,7 @@ button { font: inherit; color: inherit; }
 }
 .video-body h3 {
   margin-top: 8px;
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -492,7 +492,7 @@ button { font: inherit; color: inherit; }
 }
 .compare h3 {
   margin-top: 16px;
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 600;
   line-height: 1.5;
   letter-spacing: -0.02em;
@@ -541,7 +541,7 @@ button { font: inherit; color: inherit; }
   margin-bottom: 16px;
 }
 .table-head h3 {
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 600;
   letter-spacing: -0.01em;
   color: var(--ink);
@@ -704,7 +704,7 @@ tbody td + td { border-left: 1px solid var(--line); }
 }
 .part h3 {
   margin-top: 10px;
-  font-size: 16.5px;
+  font-size: 17px;
   font-weight: 600;
   letter-spacing: -0.01em;
   color: var(--ink);
@@ -830,7 +830,6 @@ tbody td + td { border-left: 1px solid var(--line); }
   word-break: break-all;
 }
 .contact-row dd a:hover { color: var(--accent); }
-.contact-row dd a:hover { color: var(--accent); }
 .contact-hint {
   margin-top: 24px;
   max-width: 30em;
@@ -914,15 +913,18 @@ tbody td + td { border-left: 1px solid var(--line); }
   color: var(--muted);
 }
 .way-head h3 {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   letter-spacing: -0.01em;
   color: var(--ink);
 }
 .way-frame {
-  display: block;
-  border: 1px solid var(--line-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 358 / 1000;
   background: var(--white);
+  border: 1px solid var(--line-strong);
   line-height: 0;
 }
 .way-frame:hover { border-color: var(--ink); }
@@ -1086,6 +1088,7 @@ tbody td + td { border-left: 1px solid var(--line); }
   .contact-grid { grid-template-columns: 1fr; }
   .way-maps { margin-top: 34px; padding-top: 26px; }
   .way-grid { grid-template-columns: 1fr; gap: 32px; }
+  .way-frame { aspect-ratio: auto; }
   .contact-col { padding: 26px 0 0; }
   .contact-col + .contact-col {
     margin-top: 28px;
