@@ -1015,6 +1015,77 @@ tbody td + td { border-left: 1px solid var(--line); }
   color: #9aa0a6;
 }
 
+.video-note {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.flow-title {
+  margin-top: 40px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+/* ── 자동 배기 5단계 진행표 ─────────────────────────── */
+.flow-steps {
+  display: flex;
+  align-items: stretch;
+  margin-top: 14px;
+}
+.flow-step {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 24px 14px 26px;
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  text-align: center;
+}
+.flow-icon {
+  display: block;
+  width: 34px;
+  height: 34px;
+  margin: 0 auto 12px;
+  color: #46505a;
+}
+.flow-icon svg { display: block; width: 100%; height: 100%; }
+.flow-step .k {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.flow-step .d {
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  text-wrap: balance;
+}
+.flow-arrow {
+  position: relative;
+  flex: 0 0 26px;
+  align-self: center;
+  height: 1px;
+  background: var(--line-strong);
+}
+.flow-arrow::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  right: 0;
+  width: 8px;
+  height: 8px;
+  border-top: 1px solid var(--line-strong);
+  border-right: 1px solid var(--line-strong);
+  transform: rotate(45deg);
+}
+
 /* ── 반응형 ────────────────────────────────────────── */
 @media (min-width: 960px) {
   .section-head {
@@ -1103,6 +1174,9 @@ br.desk { display: none; }
   .way-maps { margin-top: 34px; padding-top: 26px; }
   .way-grid { grid-template-columns: 1fr; gap: 32px; }
   .way-frame { aspect-ratio: auto; }
+  .flow-steps { flex-direction: column; }
+  .flow-arrow { flex: 0 0 24px; width: 1px; height: 24px; align-self: center; }
+  .flow-arrow::after { top: auto; bottom: 0; right: -4px; transform: rotate(135deg); }
   .contact-col { padding: 26px 0 0; }
   .contact-col + .contact-col {
     margin-top: 28px;
