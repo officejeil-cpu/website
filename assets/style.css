@@ -813,8 +813,8 @@ tbody td + td { border-left: 1px solid var(--line); }
 }
 .contact-row {
   display: grid;
-  grid-template-columns: 20px minmax(0, 1fr);
-  gap: 6px;
+  grid-template-columns: 18px minmax(0, 1fr);
+  gap: 4px;
   align-items: center;
 }
 .contact-row dt {
