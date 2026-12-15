@@ -813,15 +813,19 @@ tbody td + td { border-left: 1px solid var(--line); }
 }
 .contact-row {
   display: grid;
-  grid-template-columns: 68px minmax(0, 1fr);
-  gap: 16px;
-  align-items: baseline;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
 }
 .contact-row dt {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.06em;
   color: var(--muted);
+}
+.contact-row dt svg {
+  display: block;
+  color: #3d3d3d;
 }
 .contact-row dd a {
   font-size: 25px;
