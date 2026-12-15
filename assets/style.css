@@ -1038,6 +1038,9 @@ tbody td + td { border-left: 1px solid var(--line); }
   .patent-figure { max-width: 300px; }
 }
 
+br.desk { display: none; }
+@media (min-width: 900px) { br.desk { display: inline; } }
+
 @media (max-width: 900px) {
   .header-inner { height: 68px; }
   .nav-toggle { display: flex; }
