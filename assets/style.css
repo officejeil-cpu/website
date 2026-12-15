@@ -172,6 +172,7 @@ button { font: inherit; color: inherit; }
 }
 .brand-text em {
   font-style: normal;
+  white-space: nowrap;
   margin-left: 7px;
   font-size: 9px;
   font-weight: 500;
@@ -1004,6 +1005,7 @@ tbody td + td { border-left: 1px solid var(--line); }
 }
 .footer-brand em {
   font-style: normal;
+  white-space: nowrap;
   margin-left: 6px;
   font-size: 9px;
   font-weight: 500;
@@ -1213,6 +1215,11 @@ br.desk { display: none; }
   .contact-row dd a { font-size: 22px; }
   .footer-inner { flex-direction: column; gap: 20px; }
   .footer-info { text-align: left; }
+}
+
+@media (max-width: 420px) {
+  .brand-text em { font-size: 8px; margin-left: 5px; }
+  .brand-text strong { font-size: 17px; }
 }
 
 @media (max-width: 640px) {
