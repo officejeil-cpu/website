@@ -939,6 +939,7 @@ tbody td + td { border-left: 1px solid var(--line); }
 }
 .footer-brand strong {
   display: block;
+  line-height: 1.15;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -946,7 +947,8 @@ tbody td + td { border-left: 1px solid var(--line); }
 }
 .footer-brand span {
   display: block;
-  margin-top: 3px;
+  line-height: 1.2;
+  margin-top: 1px;
   font-size: 9px;
   font-weight: 500;
   letter-spacing: 0.13em;
