@@ -165,10 +165,19 @@ button { font: inherit; color: inherit; }
   line-height: 1.15;
 }
 .brand-text strong {
-  font-size: 15.5px;
+  font-size: 19px;
   font-weight: 700;
   color: var(--ink);
   letter-spacing: -0.01em;
+}
+.brand-text em {
+  font-style: normal;
+  margin-left: 7px;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  color: var(--faint);
+  vertical-align: 2px;
 }
 .brand-text small {
   margin-top: 3px;
@@ -176,6 +185,7 @@ button { font: inherit; color: inherit; }
   font-weight: 500;
   letter-spacing: 0.13em;
   color: var(--faint);
+  white-space: nowrap;
 }
 
 .site-nav {
@@ -987,19 +997,29 @@ tbody td + td { border-left: 1px solid var(--line); }
 .footer-brand strong {
   display: block;
   line-height: 1.15;
-  font-size: 14px;
+  font-size: 17px;
   font-weight: 700;
   letter-spacing: -0.01em;
   color: var(--ink);
 }
-.footer-brand span {
-  display: block;
-  line-height: 1.2;
-  margin-top: 1px;
+.footer-brand em {
+  font-style: normal;
+  margin-left: 6px;
   font-size: 9px;
   font-weight: 500;
   letter-spacing: 0.13em;
   color: var(--faint);
+  vertical-align: 1px;
+}
+.footer-brand span {
+  display: block;
+  line-height: 1.2;
+  margin-top: 2px;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  color: var(--faint);
+  white-space: nowrap;
 }
 .footer-info {
   text-align: right;
