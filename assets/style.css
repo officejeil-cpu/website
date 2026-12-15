@@ -937,6 +937,9 @@ tbody td + td { border-left: 1px solid var(--line); }
   height: 30px;
   width: auto;
 }
+.footer-brand > div {
+  transform: translateY(3px);
+}
 .footer-brand strong {
   display: block;
   line-height: 1.15;
