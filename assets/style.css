@@ -416,8 +416,9 @@ button { font: inherit; color: inherit; }
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 960 / 1056;
-  background: #000;
+  aspect-ratio: 960 / 1152;
+  object-fit: contain;
+  background: var(--white);
 }
 .video-body {
   padding: 22px 22px 24px;
