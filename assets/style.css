@@ -219,7 +219,7 @@ button { font: inherit; color: inherit; }
   align-items: center;
   justify-content: center;
   padding: 0;
-  color: #3d3d3d;
+  color: #8f959c;            /* 평상시 아이콘 — 기존 #3d3d3d에서 약 50% 연하게 */
   border-bottom: 0;
   transition: color 0.18s ease;
 }
