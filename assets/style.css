@@ -259,15 +259,15 @@ button { font: inherit; color: inherit; }
 
 .hero-inner {
   display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  column-gap: 36px;
+  grid-template-columns: minmax(0, 0.89fr) minmax(0, 1.11fr);
+  column-gap: 10px;
   align-items: center;
 }
 
 .hero-media {
   justify-self: end;
   width: 100%;
-  max-width: 540px;
+  max-width: 640px;
   margin-right: 0;
 }
 .hero-illustration {
@@ -1617,7 +1617,7 @@ br.desk { display: none; }
   .wrap { padding: 0 22px; }
   .hero { padding: 52px 0 60px; }
   .hero-inner { grid-template-columns: 1fr; row-gap: 30px; }
-  .hero-media { justify-self: start; max-width: 340px; margin-right: 0; }
+  .hero-media { justify-self: start; max-width: 100%; margin-right: 0; }
   .hero h1 { font-size: 30px; line-height: 1.35; }
   .section { padding: 62px 0; }
   .section-head { margin-bottom: 32px; }
