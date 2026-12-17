@@ -266,16 +266,20 @@ button { font: inherit; color: inherit; }
   justify-self: end;
   width: 100%;
   max-width: 372px;
+  /* 영상 오른쪽 끝을 조금 안쪽으로 물려, 영상 속 가장 오른쪽 객체(서브 후드)가
+     상단 헤더의 이메일 아이콘 오른쪽 끝선을 넘지 않게 한다. */
+  margin-right: 14px;
 }
 .hero-video {
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 960 / 1152;
-  border: 1px solid var(--line-strong);
-  border-radius: 12px;
-  background: var(--white);
-  box-shadow: 0 16px 36px rgba(17, 17, 17, 0.08);
+  /* 카드(테두리·모서리·그림자·바탕)를 걷어내고, 흰 바탕 위에 객체만 떠 보이게 한다. */
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .hero h1 {
@@ -1284,7 +1288,7 @@ br.desk { display: none; }
   .wrap { padding: 0 22px; }
   .hero { padding: 52px 0 60px; }
   .hero-inner { grid-template-columns: 1fr; row-gap: 30px; }
-  .hero-media { justify-self: start; max-width: 340px; }
+  .hero-media { justify-self: start; max-width: 340px; margin-right: 0; }
   .hero h1 { font-size: 30px; line-height: 1.35; }
   .section { padding: 62px 0; }
   .section-head { margin-bottom: 32px; }
