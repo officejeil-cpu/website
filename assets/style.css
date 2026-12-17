@@ -145,7 +145,7 @@ button { font: inherit; color: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 32px;
-  height: 74px;
+  height: 86px;
 }
 
 .brand {
@@ -156,7 +156,7 @@ button { font: inherit; color: inherit; }
 }
 .brand img {
   display: block;
-  height: 34px;
+  height: 51px;
   width: auto;
 }
 .brand-text {
@@ -1101,7 +1101,7 @@ tbody td + td { border-left: 1px solid var(--line); }
 }
 .footer-brand img {
   display: block;
-  height: 30px;
+  height: 45px;
   width: auto;
 }
 .footer-brand > div {
@@ -1253,7 +1253,7 @@ br.desk { display: none; }
 @media (min-width: 900px) { br.desk { display: inline; } }
 
 @media (max-width: 900px) {
-  .header-inner { height: 68px; }
+  .header-inner { height: 78px; }
   .nav-toggle { display: flex; }
   .site-nav {
     position: absolute;
