@@ -1,27 +1,27 @@
 @font-face {
   font-family: "Pretendard";
-  src: url("fonts/Pretendard-Regular.woff2?v=20261217v") format("woff2");
+  src: url("fonts/Pretendard-Regular.woff2?v=20261217w") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Pretendard";
-  src: url("fonts/Pretendard-Medium.woff2?v=20261217v") format("woff2");
+  src: url("fonts/Pretendard-Medium.woff2?v=20261217w") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Pretendard";
-  src: url("fonts/Pretendard-SemiBold.woff2?v=20261217v") format("woff2");
+  src: url("fonts/Pretendard-SemiBold.woff2?v=20261217w") format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Pretendard";
-  src: url("fonts/Pretendard-Bold.woff2?v=20261217v") format("woff2");
+  src: url("fonts/Pretendard-Bold.woff2?v=20261217w") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -727,7 +727,7 @@ tbody td + td { border-left: 1px solid var(--line); }
   color: var(--faint);
 }
 
-/* 법령 원칙 · 예외 인포그래픽 */
+/* 법령 판단 도표 */
 .law { margin-top: 56px; }
 .law-head {
   padding-bottom: 20px;
@@ -759,53 +759,207 @@ tbody td + td { border-left: 1px solid var(--line); }
   text-wrap: balance;
 }
 
-.law-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-  margin-top: 24px;
-  align-items: stretch;
+/* 결론 먼저 */
+.law-lead {
+  margin-top: 26px;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.42;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+  text-wrap: balance;
 }
-.law-card {
-  display: flex;
-  flex-direction: column;
-  padding: 22px 24px 24px;
+.law-lead .accent { color: var(--accent); }
+.law-lead-sub {
+  margin-top: 9px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+/* 질문 1 = 법규 원문 */
+.law-q {
+  margin-top: 30px;
+  padding: 24px 28px 26px;
   border: 1px solid var(--line-strong);
   background: var(--white);
 }
-.law-principle {
+.law-q-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.law-q-tag {
+  flex: none;
+  padding: 3px 9px 4px;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  background: #f4f8fc;
+  border: 1px solid #d7e3ef;
+}
+.law-q-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.law-q-sub {
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.law-quote {
+  margin: 18px 0 0;
+  padding: 2px 0 2px 20px;
+  border-left: 2px solid #cdd3da;
+}
+.law-quote-src {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--faint);
+}
+.law-quote-text {
+  margin-top: 8px;
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: #3f4348;
+  text-wrap: pretty;
+}
+.law-quote-text + .law-quote-text { margin-top: 10px; }
+.law-quote-text strong { font-weight: 600; color: var(--ink); }
+
+/* 분기 연결선 */
+.law-split {
+  position: relative;
+  height: 32px;
+}
+.law-split::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 100%;
+  background: var(--line-strong);
+}
+.law-split::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  right: 25%;
+  height: 1px;
+  background: var(--line-strong);
+}
+
+/* 좌우 분기 */
+.law-branch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+}
+.law-side {
+  position: relative;
+  padding: 28px 12px 0;
+}
+.law-side::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 28px;
+  background: var(--line-strong);
+}
+.law-side::after {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  margin-left: -3.5px;
+  border-right: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+  transform: rotate(45deg);
+}
+
+.law-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px 26px 22px;
+  border: 1px solid var(--line-strong);
+  background: var(--soft);
+}
+.law-side-principle .law-card {
   border-color: var(--accent);
+  background: #f4f8fc;
   box-shadow: inset 0 3px 0 var(--accent);
 }
-.law-exception { background: var(--soft); }
 
-.law-badge {
+.law-card-tag {
   align-self: flex-start;
-  padding: 5px 11px;
+  padding: 4px 10px;
   font-size: 11.5px;
   font-weight: 600;
   line-height: 1.45;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
 }
-.law-principle .law-badge { background: var(--accent); color: #fff; }
-.law-exception .law-badge { background: #e3e6ea; color: #3f464d; }
+.law-side-principle .law-card-tag { background: var(--accent); color: #fff; }
+.law-side-exception .law-card-tag { background: #e3e6ea; color: #3f464d; }
 
-.law-figure {
-  margin: 16px 0 0;
+.law-when {
+  margin-top: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--faint);
+}
+.law-cond {
+  margin-top: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.law-cond em {
+  display: block;
+  margin-top: 5px;
+  font-size: 12.5px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+
+.law-art {
+  margin: 20px 0 0;
   padding: 12px 10px 10px;
   background: var(--white);
   border: 1px solid var(--line);
 }
-.law-exception .law-figure { border-color: #dfe3e7; }
-.law-figure svg {
+.law-side-principle .law-art { border-color: #d7e3ef; }
+.law-art svg {
   display: block;
   width: 100%;
-  max-width: 420px;
+  max-width: 360px;
   margin: 0 auto;
   height: auto;
 }
-.law-figure figcaption {
-  margin-top: 8px;
+.law-art figcaption {
+  margin-top: 10px;
   font-size: 12px;
   line-height: 1.6;
   color: var(--muted);
@@ -813,48 +967,124 @@ tbody td + td { border-left: 1px solid var(--line); }
   text-wrap: balance;
 }
 
-.law-text {
-  margin-top: 16px;
-  font-size: 14.5px;
-  line-height: 1.8;
-  letter-spacing: -0.005em;
-  color: #3a3a3a;
-  text-wrap: pretty;
+.law-do {
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+  color: var(--accent);
 }
-.law-text strong { font-weight: 600; color: var(--ink); }
-.law-text .ppm { color: var(--accent); font-weight: 700; }
+.law-do::before { content: "→ "; }
 
-.law-result {
+.law-sub {
+  margin-top: 18px;
+  padding: 14px 16px 12px;
+  background: var(--white);
+  border: 1px solid var(--line);
+}
+.law-sub-tag {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #3f464d;
+}
+.law-sub-list { margin-top: 10px; }
+.law-sub-list li {
   display: flex;
   align-items: baseline;
-  gap: 4px 10px;
-  flex-wrap: wrap;
-  margin-top: auto;
-  padding-top: 16px;
-  border-top: 1px solid var(--line-strong);
-  font-size: 12.5px;
-  line-height: 1.6;
-  color: var(--muted);
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 8px;
+  margin-top: 8px;
+  border-top: 1px dashed #dfe3e7;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #4b4b4b;
 }
-.law-result strong {
-  flex: none;
+.law-sub-list li:first-child {
+  padding-top: 0;
+  margin-top: 0;
+  border-top: 0;
+}
+.law-sub-list strong { flex: none; font-weight: 600; color: var(--ink); }
+.law-sub-list span { text-align: right; }
+
+.law-verdict {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
   font-size: 13px;
   font-weight: 700;
-  letter-spacing: 0.01em;
+  line-height: 1.55;
+  letter-spacing: -0.005em;
 }
-.law-mark-yes { color: var(--accent); }
-.law-mark-no { color: #8a8f96; }
+.law-side-principle .law-verdict { border-top-color: #cfe0ee; color: var(--accent); }
+.law-side-exception .law-verdict { border-top-color: #e2e5e9; color: #8a8f96; }
+.law-mark { margin-right: 2px; }
 
-.law-note {
-  margin-top: 20px;
-  padding-left: 14px;
-  border-left: 2px solid var(--accent);
-  font-size: 13.5px;
-  line-height: 1.75;
-  color: #4b4b4b;
+/* 두 갈래가 결론으로 모이는 연결선 */
+.law-merge {
+  position: relative;
+  height: 58px;
+}
+.law-merge-drop {
+  position: absolute;
+  top: 0;
+  width: 1px;
+  height: 26px;
+  background: var(--line-strong);
+}
+.law-merge-drop-l { left: 25%; }
+.law-merge-drop-r { left: 75%; }
+.law-merge-bar {
+  position: absolute;
+  top: 26px;
+  left: 25%;
+  right: 25%;
+  height: 1px;
+  background: var(--line-strong);
+}
+.law-merge-stem {
+  position: absolute;
+  top: 26px;
+  left: 50%;
+  width: 1px;
+  height: 32px;
+  background: var(--line-strong);
+}
+.law-merge-stem::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: -3px;
+  width: 7px;
+  height: 7px;
+  border-right: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+  transform: rotate(45deg);
+}
+
+.law-conclusion {
+  padding: 22px 26px 24px;
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--accent);
+  background: var(--white);
+}
+.law-conclusion-tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+.law-conclusion-body {
+  margin-top: 8px;
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: #3f4348;
   text-wrap: pretty;
 }
-.law-note strong { font-weight: 600; color: var(--ink); }
+.law-conclusion-body strong { font-weight: 600; color: var(--ink); }
 
 /* ── 특허기술 ──────────────────────────────────────── */
 .patent-grid {
@@ -1400,12 +1630,6 @@ br.desk { display: none; }
   .compare-grid { grid-template-columns: 1fr; gap: 16px; }
   .compare { padding: 24px 22px 26px; }
   .table-block { margin-top: 40px; }
-  .law { margin-top: 40px; }
-  .law-grid { grid-template-columns: 1fr; gap: 14px; margin-top: 20px; }
-  .law-card { padding: 18px 18px 20px; }
-  .law-figure { padding: 8px 6px 8px; }
-  .law-text { font-size: 14px; }
-  .law-note { font-size: 13px; }
 
   .patent-parts { flex-direction: column; }
   .part-arrow {
@@ -1437,6 +1661,38 @@ br.desk { display: none; }
   .contact-row dd a { font-size: 22px; }
   .footer-inner { flex-direction: column; gap: 20px; }
   .footer-info { text-align: left; }
+}
+
+/* 법령 도표 — 한 줄로 쌓기 */
+@media (max-width: 720px) {
+  .law { margin-top: 40px; }
+  .law-lead { margin-top: 22px; font-size: 22px; line-height: 1.45; }
+  .law-lead-sub { font-size: 13px; }
+
+  .law-q { margin-top: 24px; padding: 20px 18px 22px; }
+  .law-q-title { font-size: 17px; }
+  .law-quote { padding-left: 14px; }
+  .law-quote-text { font-size: 13.5px; line-height: 1.8; }
+
+  .law-split { height: 22px; }
+  .law-split::after { display: none; }
+
+  .law-branch { grid-template-columns: 1fr; }
+  .law-side { padding: 22px 0 0; }
+  .law-side::before { height: 22px; }
+  .law-side::after { top: 14px; }
+
+  .law-card { padding: 20px 18px 20px; }
+  .law-cond { font-size: 15px; }
+  .law-art { padding: 10px 8px 8px; }
+
+  .law-merge { height: 48px; }
+  .law-merge-drop,
+  .law-merge-bar { display: none; }
+  .law-merge-stem { top: 0; height: 48px; }
+
+  .law-conclusion { padding: 20px 18px 22px; }
+  .law-conclusion-body { font-size: 13.5px; line-height: 1.8; }
 }
 
 @media (max-width: 420px) {
