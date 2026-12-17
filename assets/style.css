@@ -231,6 +231,7 @@ button { font: inherit; color: inherit; }
 
 .nav-toggle {
   display: none;
+  flex: none;
   flex-direction: column;
   justify-content: center;
   gap: 5px;
@@ -1336,6 +1337,7 @@ br.desk { display: none; }
 @media (max-width: 420px) {
   .brand-text em { font-size: 8px; margin-left: 5px; }
   .brand-text strong { font-size: 17px; }
+  .header-inner { gap: 10px; }   /* 320px 폭에서도 로고·문구와 메뉴 버튼이 겹치지 않도록 */
 }
 
 @media (max-width: 640px) {
