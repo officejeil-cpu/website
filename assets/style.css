@@ -1056,7 +1056,7 @@ tbody td + td { border-left: 1px solid var(--line); }
 }
 .way-frame {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   aspect-ratio: 358 / 1000;
   background: var(--white);
