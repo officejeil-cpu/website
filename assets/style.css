@@ -163,6 +163,7 @@ button { font: inherit; color: inherit; }
   display: flex;
   flex-direction: column;
   line-height: 1.15;
+  transform: translateY(4px);   /* 로고(51px)의 시각적 중심선에 두 줄 문구의 수직 중심을 맞춘 값 — 로고 높이의 1/12 */
 }
 .brand-text strong {
   font-size: 19px;
@@ -1106,7 +1107,7 @@ tbody td + td { border-left: 1px solid var(--line); }
   width: auto;
 }
 .footer-brand > div {
-  transform: translateY(3px);
+  transform: translateY(4px);   /* 로고(45px)의 시각적 중심선에 문구를 맞춘 값 — 상단 헤더와 같은 비율(높이의 1/12) */
 }
 .footer-brand strong {
   display: block;
