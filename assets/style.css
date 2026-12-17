@@ -408,9 +408,11 @@ button { font: inherit; color: inherit; }
   border: 1px solid var(--line-strong);
 }
 .video-frame {
+  position: relative;
   padding: 10px;
   background: var(--white);
   border-bottom: 1px solid var(--line);
+  cursor: pointer;
 }
 .video-frame video {
   display: block;
@@ -419,6 +421,75 @@ button { font: inherit; color: inherit; }
   aspect-ratio: 960 / 1152;
   object-fit: contain;
   background: var(--white);
+  cursor: pointer;
+}
+.video-frame video::-webkit-media-controls,
+.video-frame video::-webkit-media-controls-enclosure,
+.video-frame video::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.video-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 80px;
+  height: 80px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  border: 1.5px solid rgba(255, 255, 255, 0.65);
+  border-radius: 50%;
+  background: rgba(15, 39, 68, 0.42);
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 6px 22px rgba(15, 39, 68, 0.2);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  text-shadow: 0 1px 3px rgba(15, 39, 68, 0.55);
+  transition: opacity 0.22s ease, transform 0.22s ease, background-color 0.18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.video-btn svg {
+  display: none;
+  width: 28px;
+  height: 28px;
+}
+.video-btn[data-state="play"] .ico-play,
+.video-btn[data-state="pause"] .ico-pause,
+.video-btn[data-state="replay"] .ico-replay {
+  display: block;
+}
+.video-btn-txt {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+.video-btn:hover {
+  background: rgba(15, 39, 68, 0.62);
+}
+.video-btn:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px rgba(15, 39, 68, 0.85);
+}
+.video-frame.is-playing .video-btn {
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0.9);
+}
+.video-frame.is-playing.is-btn-visible .video-btn,
+.video-frame.is-playing .video-btn:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, -50%) scale(1);
 }
 .video-body {
   padding: 22px 22px 24px;

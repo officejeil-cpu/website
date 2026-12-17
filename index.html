@@ -14,7 +14,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="제일멸균안전">
 <link rel="icon" href="assets/favicon.png" type="image/png">
-<link rel="stylesheet" href="assets/style.css?v=20261215r">
+<link rel="stylesheet" href="assets/style.css?v=20261217h">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -96,10 +96,16 @@
       <div class="video-grid">
         <article class="video-card">
           <div class="video-frame">
-            <video controls playsinline preload="metadata" poster="assets/demo-poster.jpg?v=20261217f" aria-label="자동 배기 모드 작동 시연 영상">
+            <video playsinline preload="metadata" poster="assets/demo-poster.jpg?v=20261217f" aria-label="자동 배기 모드 작동 시연 영상">
               <source src="videos/demo.mp4?v=20261217g" type="video/mp4">
               브라우저가 동영상을 지원하지 않으면 <a href="videos/demo.mp4?v=20261217g">자동 배기 시연 영상</a>을 내려받아 주세요.
             </video>
+            <button class="video-btn" type="button" data-state="play" aria-label="영상 재생" title="재생">
+              <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
+              <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
+              <svg class="ico-replay" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
+              <span class="video-btn-txt" aria-hidden="true">재생</span>
+            </button>
           </div>
           <div class="video-body">
             <p class="video-label"><span>01</span> 자동 배기 모드</p>
@@ -121,10 +127,16 @@
 
         <article class="video-card">
           <div class="video-frame">
-            <video controls playsinline preload="metadata" poster="assets/manual-poster.jpg?v=20261217f" aria-label="수동 운전 모드 작동 시연 영상">
+            <video playsinline preload="metadata" poster="assets/manual-poster.jpg?v=20261217f" aria-label="수동 운전 모드 작동 시연 영상">
               <source src="videos/manual.mp4?v=20261217f" type="video/mp4">
               브라우저가 동영상을 지원하지 않으면 <a href="videos/manual.mp4?v=20261217f">수동 운전 시연 영상</a>을 내려받아 주세요.
             </video>
+            <button class="video-btn" type="button" data-state="play" aria-label="영상 재생" title="재생">
+              <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
+              <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
+              <svg class="ico-replay" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
+              <span class="video-btn-txt" aria-hidden="true">재생</span>
+            </button>
           </div>
           <div class="video-body">
             <p class="video-label"><span>02</span> 수동 운전 모드</p>
@@ -435,6 +447,6 @@
   </div>
 </footer>
 
-<script src="assets/main.js" defer></script>
+<script src="assets/main.js?v=20261217h" defer></script>
 </body>
 </html>
