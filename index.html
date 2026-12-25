@@ -54,8 +54,8 @@
     </button>
 
     <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
-      <a href="#system">배기시스템</a>
       <a href="#standard">설치기준</a>
+      <a href="#system">배기시스템</a>
       <a href="#patent">특허기술</a>
       <a href="#products">취급 품목</a>
       <a href="#contact">오시는 길</a>
@@ -90,105 +90,8 @@
     </div>
   </section>
 
-  <!-- 작동 시연 -->
-  <section class="section section-soft" id="system">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">작동 시연</p>
-        <h2>자동 배기와 수동 운전,<br class="desk"> 두 가지 방식으로 작동합니다</h2>
-        <p class="lead">멸균 후 남은 잔류 가스와 도어·밸브에서 새는 누출 가스를 상부 후드와 하부 후드에서 흡입해 하나의 배기구로 배출합니다. 실제 작동 순서를 영상으로 확인하세요.</p>
-      </div>
-
-      <div class="video-grid">
-        <article class="video-card">
-          <div class="video-frame">
-            <video playsinline preload="metadata" poster="assets/demo-poster.jpg?v=20261217f" aria-label="자동 배기 모드 작동 시연 영상">
-              <source src="videos/demo.mp4?v=20261217g" type="video/mp4">
-              브라우저가 동영상을 지원하지 않으면 <a href="videos/demo.mp4?v=20261217g">자동 배기 시연 영상</a>을 내려받아 주세요.
-            </video>
-            <button class="video-btn" type="button" data-state="play" aria-label="영상 재생" title="재생">
-              <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
-              <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
-              <svg class="ico-replay" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
-              <span class="video-btn-txt" aria-hidden="true">재생</span>
-            </button>
-          </div>
-          <div class="video-body">
-            <p class="video-label"><span>01</span> 자동 배기 모드</p>
-            <h3>대기·멸균 전 과정에서 잔류ㆍ누출가스를 상시 감지·배기</h3>
-            <p class="flow-title">자동 배기 모드 진행 순서</p>
-            <div class="flow-steps" aria-label="자동 배기 모드 진행 순서">
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h5v16H4z"/><path d="M11 5h9v14h-9"/><path d="M15 12h4"/></svg></span><span class="flow-txt"><span class="k">도어 개방</span><span class="d">잔류 가스가 상부로 올라올 수 있습니다</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4"/><path d="M6 9a6 6 0 0 1 12 0"/><path d="M9 12a3 3 0 0 1 6 0"/><path d="M12 15v6"/></svg></span><span class="flow-txt"><span class="k">가스 감지</span><span class="d">상부 흡입구로부터 흡입한 가스를 감지</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="6" height="8" rx="1"/><rect x="15" y="8" width="6" height="8" rx="1"/><path d="M9 12h2"/><path d="M13 12h2"/><path d="M11 9.5v5"/></svg></span><span class="flow-txt"><span class="k">신호 전달</span><span class="d">AES 컨트롤러로 신호를 보냄</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 12c2-3 5-3 7 0"/><path d="M12 12c-2 3-5 3-7 0"/><path d="M12 12v6"/></svg></span><span class="flow-txt"><span class="k">배기팬 가동</span><span class="d">작동 신호를 받아 팬이 돌아감</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10a3 3 0 0 1 3 3v1"/><path d="M3 12h9"/><path d="M3 16h10"/><path d="M16 12h5"/><path d="M18 9l3 3-3 3"/></svg></span><span class="flow-txt"><span class="k">배기구 배출</span><span class="d">모아진 가스를 하나의 배기구로</span></span></div>
-                  </div>
-          </div>
-        </article>
-
-        <article class="video-card">
-          <div class="video-frame">
-            <video playsinline preload="metadata" poster="assets/manual-poster.jpg?v=20261217f" aria-label="수동 운전 모드 작동 시연 영상">
-              <source src="videos/manual.mp4?v=20261217f" type="video/mp4">
-              브라우저가 동영상을 지원하지 않으면 <a href="videos/manual.mp4?v=20261217f">수동 운전 시연 영상</a>을 내려받아 주세요.
-            </video>
-            <button class="video-btn" type="button" data-state="play" aria-label="영상 재생" title="재생">
-              <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
-              <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
-              <svg class="ico-replay" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
-              <span class="video-btn-txt" aria-hidden="true">재생</span>
-            </button>
-          </div>
-          <div class="video-body">
-            <p class="video-label"><span>02</span> 수동 운전 모드</p>
-            <h3>작업자가 필요할 때 직접 배기</h3>
-                        <p class="flow-title">수동 운전 모드 진행 순서</p>
-            <div class="flow-steps" aria-label="수동 운전 모드 진행 순서">
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M12 11V4.5a1.5 1.5 0 0 1 3 0V11"/><path d="M15 11V6.5a1.5 1.5 0 0 1 3 0V14a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L6 15"/><path d="M9 11V8.5a1.5 1.5 0 0 0-3 0V14"/></svg></span><span class="flow-txt"><span class="k">수동 조작</span><span class="d">선택스위치를 직접 돌림</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 12c2-3 5-3 7 0"/><path d="M12 12c-2 3-5 3-7 0"/><path d="M12 12v6"/></svg></span><span class="flow-txt"><span class="k">배기팬 가동</span><span class="d">스위치를 돌리면 즉시 작동</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9a3 3 0 0 0 0-6"/><path d="M3 12h13a3 3 0 0 1 0 6"/><path d="M3 16h7"/><path d="M16 19l3 3 3-3"/><path d="M19 22v-6"/></svg></span><span class="flow-txt"><span class="k">강제 배기</span><span class="d">먼지·분진·가스를 강제 배출</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg></span><span class="flow-txt"><span class="k">가동 전후 환기</span><span class="d">환기가 필요할 때 직접 배기</span></span></div>
-                  </div>
-
-          </div>
-        </article>
-      </div>
-
-      <p class="video-disclaimer">※ 본 영상은 멸균 잔류ㆍ누출 유독가스 자동배기장치의 작동 원리와 안전관리의 필요성을 이해하기 쉽게 전달하기 위해 제작된 가상 시뮬레이션 영상입니다. 실제 설치 환경에 따라 구성이 다를 수 있습니다.</p>
-
-      <div class="points" aria-label="가스 채취 지점">
-        <p class="panel-head">가스 채취 지점 · 상부와 하부를 동시에 감시합니다</p>
-        <dl class="panel-list">
-          <div class="panel-row">
-            <dt>상부</dt>
-            <dd>
-              <strong>멸균기 문 상단</strong>
-              <span>바닥에서 약 1,500 mm</span>
-            </dd>
-          </div>
-          <div class="panel-row">
-            <dt>하부</dt>
-            <dd>
-              <strong>잔류 가스가 머물 수 있는 지점</strong>
-              <span>멸균실 바닥에서 약 200 mm</span>
-            </dd>
-          </div>
-        </dl>
-        <p class="panel-foot">상·하부 두 지점을 하나의 흡입형 감지기에 연결해 함께 감시합니다. 한쪽만 감시하면 놓치는 잔류ㆍ누출이 생길 수 있습니다.</p>
-      </div>
-    </div>
-  </section>
-
   <!-- 설치 기준 -->
-  <section class="section" id="standard">
+  <section class="section section-soft" id="standard">
     <div class="wrap">
       <div class="section-head">
         <p class="kicker">설치 기준</p>
@@ -391,6 +294,103 @@
           <p class="law-conclusion-tag">근거</p>
           <p class="law-conclusion-body">제2호의 “공기보다 무거우면 하부”는 제1항 단서가 붙은 예외 기준입니다. 누출원이 있는 곳에 이 기준을 적용하면, 가스는 도어 옆에서 새는데 감지기는 바닥에서만 기다리게 됩니다.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 작동 시연 -->
+  <section class="section" id="system">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">작동 시연</p>
+        <h2>자동 배기와 수동 운전,<br class="desk"> 두 가지 방식으로 작동합니다</h2>
+        <p class="lead">멸균 후 남은 잔류 가스와 도어·밸브에서 새는 누출 가스를 상부 후드와 하부 후드에서 흡입해 하나의 배기구로 배출합니다. 실제 작동 순서를 영상으로 확인하세요.</p>
+      </div>
+
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-frame">
+            <video playsinline preload="metadata" poster="assets/demo-poster.jpg?v=20261217f" aria-label="자동 배기 모드 작동 시연 영상">
+              <source src="videos/demo.mp4?v=20261217g" type="video/mp4">
+              브라우저가 동영상을 지원하지 않으면 <a href="videos/demo.mp4?v=20261217g">자동 배기 시연 영상</a>을 내려받아 주세요.
+            </video>
+            <button class="video-btn" type="button" data-state="play" aria-label="영상 재생" title="재생">
+              <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
+              <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
+              <svg class="ico-replay" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
+              <span class="video-btn-txt" aria-hidden="true">재생</span>
+            </button>
+          </div>
+          <div class="video-body">
+            <p class="video-label"><span>01</span> 자동 배기 모드</p>
+            <h3>대기·멸균 전 과정에서 잔류ㆍ누출가스를 상시 감지·배기</h3>
+            <p class="flow-title">자동 배기 모드 진행 순서</p>
+            <div class="flow-steps" aria-label="자동 배기 모드 진행 순서">
+              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h5v16H4z"/><path d="M11 5h9v14h-9"/><path d="M15 12h4"/></svg></span><span class="flow-txt"><span class="k">도어 개방</span><span class="d">잔류 가스가 상부로 올라올 수 있습니다</span></span></div>
+              <div class="flow-arrow" aria-hidden="true"></div>
+              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4"/><path d="M6 9a6 6 0 0 1 12 0"/><path d="M9 12a3 3 0 0 1 6 0"/><path d="M12 15v6"/></svg></span><span class="flow-txt"><span class="k">가스 감지</span><span class="d">상부 흡입구로부터 흡입한 가스를 감지</span></span></div>
+              <div class="flow-arrow" aria-hidden="true"></div>
+              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="6" height="8" rx="1"/><rect x="15" y="8" width="6" height="8" rx="1"/><path d="M9 12h2"/><path d="M13 12h2"/><path d="M11 9.5v5"/></svg></span><span class="flow-txt"><span class="k">신호 전달</span><span class="d">AES 컨트롤러로 신호를 보냄</span></span></div>
+              <div class="flow-arrow" aria-hidden="true"></div>
+              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 12c2-3 5-3 7 0"/><path d="M12 12c-2 3-5 3-7 0"/><path d="M12 12v6"/></svg></span><span class="flow-txt"><span class="k">배기팬 가동</span><span class="d">작동 신호를 받아 팬이 돌아감</span></span></div>
+              <div class="flow-arrow" aria-hidden="true"></div>
+              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10a3 3 0 0 1 3 3v1"/><path d="M3 12h9"/><path d="M3 16h10"/><path d="M16 12h5"/><path d="M18 9l3 3-3 3"/></svg></span><span class="flow-txt"><span class="k">배기구 배출</span><span class="d">모아진 가스를 하나의 배기구로</span></span></div>
+                  </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-frame">
+            <video playsinline preload="metadata" poster="assets/manual-poster.jpg?v=20261217f" aria-label="수동 운전 모드 작동 시연 영상">
+              <source src="videos/manual.mp4?v=20261217f" type="video/mp4">
+              브라우저가 동영상을 지원하지 않으면 <a href="videos/manual.mp4?v=20261217f">수동 운전 시연 영상</a>을 내려받아 주세요.
+            </video>
+            <button class="video-btn" type="button" data-state="play" aria-label="영상 재생" title="재생">
+              <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
+              <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
+              <svg class="ico-replay" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
+              <span class="video-btn-txt" aria-hidden="true">재생</span>
+            </button>
+          </div>
+          <div class="video-body">
+            <p class="video-label"><span>02</span> 수동 운전 모드</p>
+            <h3>작업자가 필요할 때 직접 배기</h3>
+                        <p class="flow-title">수동 운전 모드 진행 순서</p>
+            <div class="flow-steps" aria-label="수동 운전 모드 진행 순서">
+              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M12 11V4.5a1.5 1.5 0 0 1 3 0V11"/><path d="M15 11V6.5a1.5 1.5 0 0 1 3 0V14a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L6 15"/><path d="M9 11V8.5a1.5 1.5 0 0 0-3 0V14"/></svg></span><span class="flow-txt"><span class="k">수동 조작</span><span class="d">선택스위치를 직접 돌림</span></span></div>
+              <div class="flow-arrow" aria-hidden="true"></div>
+              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 12c2-3 5-3 7 0"/><path d="M12 12c-2 3-5 3-7 0"/><path d="M12 12v6"/></svg></span><span class="flow-txt"><span class="k">배기팬 가동</span><span class="d">스위치를 돌리면 즉시 작동</span></span></div>
+              <div class="flow-arrow" aria-hidden="true"></div>
+              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9a3 3 0 0 0 0-6"/><path d="M3 12h13a3 3 0 0 1 0 6"/><path d="M3 16h7"/><path d="M16 19l3 3 3-3"/><path d="M19 22v-6"/></svg></span><span class="flow-txt"><span class="k">강제 배기</span><span class="d">먼지·분진·가스를 강제 배출</span></span></div>
+              <div class="flow-arrow" aria-hidden="true"></div>
+              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg></span><span class="flow-txt"><span class="k">가동 전후 환기</span><span class="d">환기가 필요할 때 직접 배기</span></span></div>
+                  </div>
+
+          </div>
+        </article>
+      </div>
+
+      <p class="video-disclaimer">※ 본 영상은 멸균 잔류ㆍ누출 유독가스 자동배기장치의 작동 원리와 안전관리의 필요성을 이해하기 쉽게 전달하기 위해 제작된 가상 시뮬레이션 영상입니다. 실제 설치 환경에 따라 구성이 다를 수 있습니다.</p>
+
+      <div class="points" aria-label="가스 채취 지점">
+        <p class="panel-head">가스 채취 지점 · 상부와 하부를 동시에 감시합니다</p>
+        <dl class="panel-list">
+          <div class="panel-row">
+            <dt>상부</dt>
+            <dd>
+              <strong>멸균기 문 상단</strong>
+              <span>바닥에서 약 1,500 mm</span>
+            </dd>
+          </div>
+          <div class="panel-row">
+            <dt>하부</dt>
+            <dd>
+              <strong>잔류 가스가 머물 수 있는 지점</strong>
+              <span>멸균실 바닥에서 약 200 mm</span>
+            </dd>
+          </div>
+        </dl>
+        <p class="panel-foot">상·하부 두 지점을 하나의 흡입형 감지기에 연결해 함께 감시합니다. 한쪽만 감시하면 놓치는 잔류ㆍ누출이 생길 수 있습니다.</p>
       </div>
     </div>
   </section>
