@@ -1,574 +1,197 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>제일멸균안전 | 멸균 잔류ㆍ누출 유독가스 자동배기장치 (AES)</title>
-<meta name="description" content="제일멸균안전이 공급하는 멸균 잔류ㆍ누출 유독가스 자동배기장치(AES)는 EO·과산화수소 멸균기의 유독가스를 누출원 가까이에서 감지하고 상·하부에서 흡입해 한 곳으로 배기합니다. 특허등록 제10-2803770호.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>제일멸균안전 | 홈페이지 새 단장 중입니다</title>
+<meta name="description" content="제일멸균안전 홈페이지를 새롭게 개편하고 있습니다. 문의: 032-623-6233, info@jeilss.co.kr">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
-<meta property="og:title" content="제일멸균안전 | 멸균 잔류ㆍ누출 유독가스 자동배기장치">
-<meta property="og:description" content="누출원 가까이에서 감지하고 바로 배기합니다. EO·과산화수소 멸균기 상·하부를 동시에 감시하는 멸균 잔류ㆍ누출 유독가스 자동배기장치.">
+<meta property="og:title" content="제일멸균안전 | 홈페이지 새 단장 중입니다">
+<meta property="og:description" content="제일멸균안전 홈페이지를 새롭게 개편하고 있습니다. 문의: 032-623-6233, info@jeilss.co.kr">
 <meta property="og:url" content="https://jeilss.co.kr/">
 <meta property="og:image" content="https://jeilss.co.kr/assets/logo.png">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="제일멸균안전">
 <link rel="icon" href="assets/favicon.png" type="image/png">
-<link rel="stylesheet" href="assets/style.css?v=20261218f">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "제일멸균안전",
-  "alternateName": "JEIL Sterilization Safety",
-  "url": "https://jeilss.co.kr/",
-  "logo": "https://jeilss.co.kr/assets/logo.png",
-  "image": "https://jeilss.co.kr/assets/logo.png",
-  "telephone": "+82-32-623-6233",
-  "email": "info@jeilss.co.kr",
-  "description": "멸균 잔류ㆍ누출 유독가스 자동배기장치(AES)와 멸균 관련 제품을 공급합니다. EO·과산화수소 멸균기의 유독가스를 누출원 가까이에서 감지하고 상·하부에서 흡입해 한 곳으로 배기합니다.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "부평대로 283 우림라이온스밸리 A동 B210호 (지하 2층)",
-    "addressLocality": "인천광역시 부평구",
-    "addressCountry": "KR"
+<style>
+  :root {
+    --accent: #004886;
+    --ink: #111111;
+    --text: #444444;
+    --muted: #888888;
+    --line: #e4e4e4;
+    --hover: #004886;
+    color-scheme: light;
   }
-}
-</script>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: #ffffff;
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, 'Malgun Gothic', 'Apple SD Gothic Neo',
+                 'Noto Sans KR', 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: max(32px, env(safe-area-inset-top, 0px))
+             max(24px, env(safe-area-inset-right, 0px))
+             max(32px, env(safe-area-inset-bottom, 0px))
+             max(24px, env(safe-area-inset-left, 0px));
+  }
+  .wrap {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  /* 상단 로고 + 회사명 */
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 24px;
+  }
+  .brand img {
+    display: block;
+    width: auto;
+    height: 46px;
+  }
+  .brand .name {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+    line-height: 1.3;
+  }
+  .rule {
+    height: 2px;
+    background: var(--accent);
+    border: 0;
+    margin: 0 0 36px;
+  }
+
+  /* 본문 */
+  .kicker {
+    margin: 0 0 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0 0 18px;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    word-break: keep-all;
+  }
+  .lead {
+    margin: 0 0 44px;
+    font-size: 15.5px;
+    line-height: 1.9;
+    color: var(--text);
+    word-break: keep-all;
+  }
+
+  /* 문의 안내 */
+  .contact-title {
+    margin: 0 0 16px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+  }
+  .contact {
+    border-top: 1px solid var(--line);
+  }
+  .row {
+    display: flex;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .row .label {
+    flex: 0 0 52px;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.75;
+  }
+  .row .value {
+    flex: 1 1 auto;
+    font-size: 15.5px;
+    color: var(--ink);
+    line-height: 1.75;
+    word-break: keep-all;
+  }
+  .row .value a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid #cfcfcf;
+    padding-bottom: 1px;
+    transition: color .15s ease, border-color .15s ease;
+  }
+  .row .value a:hover,
+  .row .value a:focus {
+    color: var(--hover);
+    border-color: var(--hover);
+  }
+  .addr {
+    font-style: normal;
+  }
+
+  footer {
+    margin-top: 40px;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+
+  @media (max-width: 400px) {
+    h1 { font-size: 22px; }
+    .brand img { height: 40px; }
+    .brand .name { font-size: 16px; }
+    .row .label { flex-basis: 46px; font-size: 12.5px; }
+    .row .value { font-size: 14.5px; }
+  }
+</style>
 </head>
-<body id="top">
-<a class="skip-link" href="#main">본문으로 바로 가기</a>
+<body>
+  <main class="wrap">
+    <div class="brand">
+      <img src="assets/logo.png" alt="제일멸균안전 로고" width="264" height="215">
+      <span class="name">제일멸균안전</span>
+    </div>
+    <hr class="rule">
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="제일멸균안전 홈으로">
-      <img src="assets/logo.png" alt="" width="264" height="215">
-      <span class="brand-text">
-        <strong>제일<em>멸균안전 전문 기업</em></strong>
-        <small>JEIL STERILIZATION SAFETY</small>
-      </span>
-    </a>
+    <p class="kicker">새 단장 안내</p>
+    <h1>홈페이지 새 단장 중입니다</h1>
+    <p class="lead">보다 정확하고 편리한 안내를 위해 홈페이지를 새롭게 개편하고 있습니다. 빠른 시일 내에 다시 찾아뵙겠습니다.</p>
 
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">
-      <span></span><span></span><span></span>
-    </button>
-
-    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
-      <a href="#standard">설치기준</a>
-      <a href="#system">배기시스템</a>
-      <a href="#patent">특허기술</a>
-      <a href="#products">취급 품목</a>
-      <a href="#contact">오시는 길</a>
-      <span class="nav-icons">
-        <a href="tel:+82326236233" aria-label="전화 문의 032-623-6233" title="전화 문의 032-623-6233">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-        </a>
-        <a href="https://mail.naver.com/write?to=info@jeilss.co.kr" target="_blank" rel="noopener" aria-label="이메일 문의 info@jeilss.co.kr" title="이메일 문의 info@jeilss.co.kr">
-          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5"></rect><path d="M3 6l9 7 9-7"></path></svg>
-        </a>
-      </span>
-    </nav>
-  </div>
-</header>
-
-<main id="main">
-
-  <!-- 히어로 -->
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-copy">
-        <p class="kicker">특허 제10-2803770호 · 멸균 잔류ㆍ누출 유독가스 자동배기장치</p>
-        <p class="hero-pretitle">출처와 근거가 불분명한 가스감지기의 ‘바닥에서 30cm’라는 설치 기준</p>
-        <h1>과연 의료기관의 멸균안전을 담보할 수 있습니까?</h1>
-        <p class="hero-statement">안전한 멸균환경, 의료기관의 책임이자 의료진과 환자의 권리입니다.</p>
-        <p class="lead">EO 및 과산화수소 멸균공정에서 발생할 수 있는 유해 멸균가스 및 증기의 누출·잔류 위험에 대응합니다. 멸균기 도어와 연결 배관, 밸브 등 주요 누출 취약부를 대상으로 상·하부 동시 포집 및 농도 분석을 수행하고, 설정된 관리 기준에 따라 필요 시 자동 배기함으로써 유해물질의 실내 확산과 의료진 및 환자의 노출 위험을 최소화합니다.</p>
+    <p class="contact-title">문의 안내</p>
+    <div class="contact">
+      <div class="row">
+        <span class="label">전화</span>
+        <span class="value"><a href="tel:+82326236233">032-623-6233</a></span>
       </div>
-
-      <div class="hero-media">
-        <img class="hero-illustration" src="assets/hero-illustration.jpg?v=20261218d" alt="바닥 30cm 가스감지기가 위쪽으로 올라가는 잔류 멸균가스를 감지하지 못하는 상황을 보여 주는 삽화" width="1258" height="708" decoding="async">
+      <div class="row">
+        <span class="label">이메일</span>
+        <span class="value"><a href="mailto:info@jeilss.co.kr">info@jeilss.co.kr</a></span>
+      </div>
+      <div class="row">
+        <span class="label">주소</span>
+        <span class="value addr">인천광역시 부평구 부평대로 283 우림라이온스밸리 A동 B210호 (지하 2층)</span>
       </div>
     </div>
-  </section>
 
-  <!-- 설치 기준 -->
-  <section class="section section-soft" id="standard">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">설치 기준</p>
-        <h2>왜 누출원 근접 감지인가</h2>
-        <p class="lead">가스의 비중만으로 설치 높이를 정하면 초기 누출을 놓칠 수 있습니다. 설치 지침의 기본 원칙은 “누출부위 가까이”입니다.</p>
-      </div>
-
-      <div class="compare-grid">
-        <article class="compare compare-before">
-          <p class="compare-tag">기존 방식</p>
-          <h3>바닥 30 cm 한 곳에서만 흡입</h3>
-          <ul>
-            <li>가스 비중만으로 설치 높이를 일률 결정</li>
-            <li>상승기류를 따라 올라온 잔류 가스는 그대로 남을 수 있음</li>
-            <li>가스가 퍼진 뒤에야 감지</li>
-          </ul>
-        </article>
-
-        <article class="compare compare-after">
-          <p class="compare-tag">제일 AES</p>
-          <h3>누출원 상·하부에서 감지해 배기</h3>
-          <ul>
-            <li>도어·장착부 가까이에서 흡입</li>
-            <li>상부·하부 후드에서 흡입해 하나의 배기구로 배출</li>
-            <li>기준 농도에 이르면 자동으로 가동</li>
-          </ul>
-          <p class="key">1.0 ppm(또는 설정값) — 이 농도에 이르면 배기팬이 스스로 작동합니다.</p>
-        </article>
-      </div>
-
-      <div class="table-block">
-        <div class="table-head">
-          <h3>EO · 과산화수소 비교</h3>
-          <p>두 물질 모두 냄새로는 감지할 수 없습니다(EO 냄새역치 약 50 ppm, 과산화수소 거의 무취). 노출기준은 1 ppm으로 같습니다.</p>
-        </div>
-        <div class="table-scroll">
-          <table>
-            <caption class="sr-only">산화에틸렌과 과산화수소의 특성 및 노출기준 비교</caption>
-            <thead>
-              <tr>
-                <th scope="col">항목</th>
-                <th scope="col">산화에틸렌 (Ethylene Oxide)</th>
-                <th scope="col">과산화수소 (Hydrogen Peroxide)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">형태</th>
-                <td data-label="EO">가스</td>
-                <td data-label="과산화수소">기화된 증기</td>
-              </tr>
-              <tr>
-                <th scope="row">공기 대비 비중</th>
-                <td data-label="EO">약 1.5 (무거움)</td>
-                <td data-label="과산화수소">약 1.2 (약간 무거움)</td>
-              </tr>
-              <tr>
-                <th scope="row">냄새로 감지</th>
-                <td data-label="EO">불가</td>
-                <td data-label="과산화수소">불가</td>
-              </tr>
-              <tr>
-                <th scope="row">노출기준 (TWA)</th>
-                <td data-label="EO"><strong class="ppm">1 ppm</strong></td>
-                <td data-label="과산화수소"><strong class="ppm">1 ppm</strong></td>
-              </tr>
-              <tr>
-                <th scope="row">주요 유해성</th>
-                <td data-label="EO">발암성(1A)·백혈병, 생식독성(유산 위험 증가), 급성 흡입독성(호흡기 자극·폐부종), 가연·폭발성</td>
-                <td data-label="과산화수소">흡입 시 폐 손상, 피부 화상·부식성, 산화성(유기물 접촉 시 발화)</td>
-              </tr>
-              <tr>
-                <th scope="row">누출이 잦은 곳</th>
-                <td data-label="EO">도어 가스켓, EO 카트리지·실린더</td>
-                <td data-label="과산화수소">카세트 교체부, 주입·기화 계통</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="source">출처: 「화학물질 및 물리적 인자의 노출기준」 고용노동부고시 제2020-48호 별표 1. 설치 위치는 「가스누출감지경보기 설치에 관한 기술상의 지침」 고용노동부고시 제2020-49호를 따릅니다. 법령 원문과 개정 여부는 설치 전에 확인하시기 바랍니다.</p>
-      </div>
-
-      <div class="law">
-        <div class="law-head">
-          <p class="law-eyebrow">법령 원문</p>
-          <h3>가스누출감지경보기 설치에 관한 기술상의 지침 제5조(설치위치)</h3>
-        </div>
-
-        <p class="law-lead">멸균실은 <span class="accent">바닥</span> 설치가 아닙니다.</p>
-        <p class="law-lead-sub">도어 · 밸브에서 직접 누출이 예상되는 곳은 누출부위 가까이 설치하는 것이 법령의 원칙입니다.</p>
-
-        <!-- 질문 1 자리 = 법규 원문 -->
-        <div class="law-q">
-          <div class="law-q-head">
-            <p class="law-q-tag">질문 1</p>
-            <p class="law-q-title">가스가 누출되는 곳이 있는가?</p>
-          </div>
-          <p class="law-q-sub">설치 위치를 정할 때 법이 먼저 보는 것은 설치 높이가 아니라 누출부위입니다.</p>
-
-          <blockquote class="law-quote">
-            <p class="law-quote-src">제5조(설치위치)</p>
-            <p class="law-quote-text">① 가스누출감지경보기는 <strong class="ppm">가능한 한 가스의 누출이 우려되는 누출부위 가까이</strong> 설치하여야 한다. <strong>다만, 직접적인 가스누출은 예상되지 않으나 주변에서 누출된 가스가 체류하기 쉬운 곳은</strong> 다음 각 호와 같은 지점에 설치하여야 한다.</p>
-            <p class="law-quote-text">2. 건축물 안에 설치되는 가스누출감지경보기는 감지대상가스의 비중이 공기보다 무거운 경우에는 건축물내의 하부에, 공기보다 가벼운 경우에는 건축물의 환기구 부근 또는 해당 건축물내의 상부에 설치하여야 한다.</p>
-          </blockquote>
-        </div>
-
-        <div class="law-split" aria-hidden="true"></div>
-
-        <div class="law-branch">
-          <div class="law-side law-side-principle">
-            <article class="law-card">
-              <p class="law-card-tag">원칙 · 제5조 제1항 본문</p>
-              <p class="law-when">이런 경우</p>
-              <p class="law-cond">가스가 누출되는 곳이 있다<em>멸균기 도어 · 밸브 · 배관 이음부 등</em></p>
-
-              <figure class="law-art">
-                <svg viewBox="0 0 340 190" role="img" aria-label="멸균기 도어에서 새는 가스를 도어 상부와 하부에 나란히 붙인 감지기가 받는 모습">
-                  <path d="M16 166h308" fill="none" stroke="#e2e5e9" stroke-width="1.4" stroke-linecap="round"/>
-                  <rect x="38" y="34" width="112" height="132" rx="5" fill="#ffffff" stroke="#8b929a" stroke-width="1.6"/>
-                  <rect x="54" y="52" width="80" height="96" rx="2" fill="#fafbfc" stroke="#8b929a" stroke-width="1.4"/>
-                  <rect x="54" y="62" width="80" height="76" rx="1.5" fill="none" stroke="#dfe3e7" stroke-width="1.2"/>
-                  <rect x="125" y="94" width="5" height="16" rx="2.5" fill="#d7dbe0"/>
-                  <path d="M78 34V16h32v18" fill="none" stroke="#c2c7cd" stroke-width="1.4" stroke-linecap="round"/>
-                  <path d="M136 58c24 0 44 2 76 4" fill="none" stroke="#004886" stroke-width="1.5" stroke-dasharray="4 3.5" stroke-linecap="round"/>
-                  <path d="M136 146c24 0 44-6 76-12" fill="none" stroke="#004886" stroke-width="1.5" stroke-dasharray="4 3.5" stroke-linecap="round"/>
-                  <text x="176" y="106" text-anchor="middle" font-size="10" fill="#004886">누출부위</text>
-                  <rect x="214" y="46" width="44" height="32" rx="5" fill="#ffffff" stroke="#004886" stroke-width="1.6"/>
-                  <circle cx="236" cy="62" r="8" fill="#f1f6fa" stroke="#004886" stroke-width="1.3"/>
-                  <circle cx="236" cy="62" r="2.6" fill="#004886"/>
-                  <path d="M225 74h9M237 74h9" stroke="#9db6cf" stroke-width="1.3" stroke-linecap="round"/>
-                  <rect x="214" y="118" width="44" height="32" rx="5" fill="#ffffff" stroke="#004886" stroke-width="1.6"/>
-                  <circle cx="236" cy="134" r="8" fill="#f1f6fa" stroke="#004886" stroke-width="1.3"/>
-                  <circle cx="236" cy="134" r="2.6" fill="#004886"/>
-                  <path d="M225 146h9M237 146h9" stroke="#9db6cf" stroke-width="1.3" stroke-linecap="round"/>
-                  <text x="266" y="66" font-size="10" fill="#004886">상부</text>
-                  <text x="266" y="138" font-size="10" fill="#004886">하부</text>
-                </svg>
-                <figcaption>누출부위 가까이, 상·하부에 함께 설치</figcaption>
-              </figure>
-
-              <p class="law-do">누출부위 가까이 · 상·하부 동시 감시</p>
-              <p class="law-verdict"><span class="law-mark">●</span> 멸균실에 해당 — 올바른 설치</p>
-            </article>
-          </div>
-
-          <div class="law-side law-side-exception">
-            <article class="law-card">
-              <p class="law-card-tag">예외 · 제5조 제1항 단서 · 제2호</p>
-              <p class="law-when">이런 경우</p>
-              <p class="law-cond">직접 누출되는 곳은 없고, 주변 가스가 고일 우려만 있다</p>
-
-              <figure class="law-art">
-                <svg viewBox="0 0 300 176" role="img" aria-label="직접 누출원이 없는 공간에서 주변 가스가 바닥에 체류해 하부에만 감지기를 설치한 모습">
-                  <path d="M26 34h248v118H26z" fill="none" stroke="#b9bfc6" stroke-width="1.4"/>
-                  <rect x="26" y="128" width="248" height="24" fill="#f2f4f6"/>
-                  <path d="M26 128h248" stroke="#d3d8dd" stroke-width="1.1"/>
-                  <circle cx="62" cy="139" r="5" fill="none" stroke="#c9ced4" stroke-width="1.2"/>
-                  <circle cx="82" cy="145" r="3.4" fill="none" stroke="#d3d8dd" stroke-width="1.2"/>
-                  <circle cx="104" cy="141" r="2.8" fill="none" stroke="#d3d8dd" stroke-width="1.2"/>
-                  <circle cx="252" cy="144" r="3.6" fill="none" stroke="#c9ced4" stroke-width="1.2"/>
-                  <path d="M120 98v16" stroke="#9aa0a6" stroke-width="1.3" stroke-linecap="round"/>
-                  <path d="M116 112l4 6 4-6" fill="none" stroke="#9aa0a6" stroke-width="1.3" stroke-linecap="round"/>
-                  <path d="M136 108v6" stroke="#9aa0a6" stroke-width="1.3" stroke-linecap="round"/>
-                  <path d="M132 112l4 6 4-6" fill="none" stroke="#9aa0a6" stroke-width="1.3" stroke-linecap="round"/>
-                  <g opacity="0.65">
-                    <rect x="44" y="52" width="52" height="60" rx="4" fill="none" stroke="#c2c7cd" stroke-width="1.3" stroke-dasharray="5 4"/>
-                    <path d="M44 52l52 60M96 52L44 112" stroke="#c2c7cd" stroke-width="1.3"/>
-                  </g>
-                  <text x="104" y="86" font-size="10" fill="#8a8f96">직접 누출원 없음</text>
-                  <rect x="150" y="114" width="38" height="34" rx="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/>
-                  <circle cx="169" cy="130" r="8" fill="#f6f7f8" stroke="#6b7280" stroke-width="1.3"/>
-                  <circle cx="169" cy="130" r="2.6" fill="#6b7280"/>
-                  <path d="M158 142h8M172 142h8" stroke="#aeb5bc" stroke-width="1.3" stroke-linecap="round"/>
-                  <text x="196" y="140" font-size="10" fill="#6b7280">하부(바닥)</text>
-                </svg>
-                <figcaption>직접 누출원이 없는 공간 — 가스가 고이는 하부에 설치</figcaption>
-              </figure>
-
-              <div class="law-sub">
-                <p class="law-sub-tag">질문 2 — 공기보다 무거운가?</p>
-                <ul class="law-sub-list">
-                  <li><strong>무겁다</strong><span>하부 (바닥)</span></li>
-                  <li><strong>가볍다</strong><span>상부 · 환기구 부근</span></li>
-                </ul>
-              </div>
-
-              <p class="law-verdict"><span class="law-mark">○</span> 멸균실에는 해당하지 않음</p>
-            </article>
-          </div>
-        </div>
-
-        <div class="law-merge" aria-hidden="true">
-          <span class="law-merge-drop law-merge-drop-l"></span>
-          <span class="law-merge-drop law-merge-drop-r"></span>
-          <span class="law-merge-bar"></span>
-          <span class="law-merge-stem"></span>
-        </div>
-
-        <div class="law-conclusion">
-          <p class="law-conclusion-tag">근거</p>
-          <p class="law-conclusion-body">제2호의 “공기보다 무거우면 하부”는 제1항 단서가 붙은 예외 기준입니다. 누출원이 있는 곳에 이 기준을 적용하면, 가스는 도어 옆에서 새는데 감지기는 바닥에서만 기다리게 됩니다.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 작동 시연 -->
-  <section class="section" id="system">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">작동 시연</p>
-        <h2>자동 배기와 수동 운전,<br class="desk"> 두 가지 방식으로 작동합니다</h2>
-        <p class="lead">멸균 후 남은 잔류 가스와 도어·밸브에서 새는 누출 가스를 상부 후드와 하부 후드에서 흡입해 하나의 배기구로 배출합니다. 실제 작동 순서를 영상으로 확인하세요.</p>
-      </div>
-
-      <div class="video-grid">
-        <article class="video-card">
-          <div class="video-frame">
-            <video playsinline preload="metadata" poster="assets/demo-poster.jpg?v=20261217f" aria-label="자동 배기 모드 작동 시연 영상">
-              <source src="videos/demo.mp4?v=20261217g" type="video/mp4">
-              브라우저가 동영상을 지원하지 않으면 <a href="videos/demo.mp4?v=20261217g">자동 배기 시연 영상</a>을 내려받아 주세요.
-            </video>
-            <button class="video-btn" type="button" data-state="play" aria-label="영상 재생" title="재생">
-              <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
-              <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
-              <svg class="ico-replay" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
-              <span class="video-btn-txt" aria-hidden="true">재생</span>
-            </button>
-          </div>
-          <div class="video-body">
-            <p class="video-label"><span>01</span> 자동 배기 모드</p>
-            <h3>대기·멸균 전 과정에서 잔류ㆍ누출가스를 상시 감지·배기</h3>
-            <p class="flow-title">자동 배기 모드 진행 순서</p>
-            <div class="flow-steps" aria-label="자동 배기 모드 진행 순서">
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h5v16H4z"/><path d="M11 5h9v14h-9"/><path d="M15 12h4"/></svg></span><span class="flow-txt"><span class="k">도어 개방</span><span class="d">잔류 가스가 상부로 올라올 수 있습니다</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4"/><path d="M6 9a6 6 0 0 1 12 0"/><path d="M9 12a3 3 0 0 1 6 0"/><path d="M12 15v6"/></svg></span><span class="flow-txt"><span class="k">가스 감지</span><span class="d">상부 흡입구로부터 흡입한 가스를 감지</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="6" height="8" rx="1"/><rect x="15" y="8" width="6" height="8" rx="1"/><path d="M9 12h2"/><path d="M13 12h2"/><path d="M11 9.5v5"/></svg></span><span class="flow-txt"><span class="k">신호 전달</span><span class="d">AES 컨트롤러로 신호를 보냄</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 12c2-3 5-3 7 0"/><path d="M12 12c-2 3-5 3-7 0"/><path d="M12 12v6"/></svg></span><span class="flow-txt"><span class="k">배기팬 가동</span><span class="d">작동 신호를 받아 팬이 돌아감</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10a3 3 0 0 1 3 3v1"/><path d="M3 12h9"/><path d="M3 16h10"/><path d="M16 12h5"/><path d="M18 9l3 3-3 3"/></svg></span><span class="flow-txt"><span class="k">배기구 배출</span><span class="d">모아진 가스를 하나의 배기구로</span></span></div>
-                  </div>
-          </div>
-        </article>
-
-        <article class="video-card">
-          <div class="video-frame">
-            <video playsinline preload="metadata" poster="assets/manual-poster.jpg?v=20261217f" aria-label="수동 운전 모드 작동 시연 영상">
-              <source src="videos/manual.mp4?v=20261217f" type="video/mp4">
-              브라우저가 동영상을 지원하지 않으면 <a href="videos/manual.mp4?v=20261217f">수동 운전 시연 영상</a>을 내려받아 주세요.
-            </video>
-            <button class="video-btn" type="button" data-state="play" aria-label="영상 재생" title="재생">
-              <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
-              <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
-              <svg class="ico-replay" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
-              <span class="video-btn-txt" aria-hidden="true">재생</span>
-            </button>
-          </div>
-          <div class="video-body">
-            <p class="video-label"><span>02</span> 수동 운전 모드</p>
-            <h3>작업자가 필요할 때 직접 배기</h3>
-                        <p class="flow-title">수동 운전 모드 진행 순서</p>
-            <div class="flow-steps" aria-label="수동 운전 모드 진행 순서">
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M12 11V4.5a1.5 1.5 0 0 1 3 0V11"/><path d="M15 11V6.5a1.5 1.5 0 0 1 3 0V14a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L6 15"/><path d="M9 11V8.5a1.5 1.5 0 0 0-3 0V14"/></svg></span><span class="flow-txt"><span class="k">수동 조작</span><span class="d">선택스위치를 직접 돌림</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 12c2-3 5-3 7 0"/><path d="M12 12c-2 3-5 3-7 0"/><path d="M12 12v6"/></svg></span><span class="flow-txt"><span class="k">배기팬 가동</span><span class="d">스위치를 돌리면 즉시 작동</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9a3 3 0 0 0 0-6"/><path d="M3 12h13a3 3 0 0 1 0 6"/><path d="M3 16h7"/><path d="M16 19l3 3 3-3"/><path d="M19 22v-6"/></svg></span><span class="flow-txt"><span class="k">강제 배기</span><span class="d">먼지·분진·가스를 강제 배출</span></span></div>
-              <div class="flow-arrow" aria-hidden="true"></div>
-              <div class="flow-step"><span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg></span><span class="flow-txt"><span class="k">가동 전후 환기</span><span class="d">환기가 필요할 때 직접 배기</span></span></div>
-                  </div>
-
-          </div>
-        </article>
-      </div>
-
-      <p class="video-disclaimer">※ 본 영상은 멸균 잔류ㆍ누출 유독가스 자동배기장치의 작동 원리와 안전관리의 필요성을 이해하기 쉽게 전달하기 위해 제작된 가상 시뮬레이션 영상입니다. 실제 설치 환경에 따라 구성이 다를 수 있습니다.</p>
-
-      <div class="points" aria-label="가스 채취 지점">
-        <p class="panel-head">가스 채취 지점 · 상부와 하부를 동시에 감시합니다</p>
-        <dl class="panel-list">
-          <div class="panel-row">
-            <dt>상부</dt>
-            <dd>
-              <strong>멸균기 문 상단</strong>
-              <span>바닥에서 약 1,500 mm</span>
-            </dd>
-          </div>
-          <div class="panel-row">
-            <dt>하부</dt>
-            <dd>
-              <strong>잔류 가스가 머물 수 있는 지점</strong>
-              <span>멸균실 바닥에서 약 200 mm</span>
-            </dd>
-          </div>
-        </dl>
-        <p class="panel-foot">상·하부 두 지점을 하나의 흡입형 감지기에 연결해 함께 감시합니다. 한쪽만 감시하면 놓치는 잔류ㆍ누출이 생길 수 있습니다.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 특허기술 -->
-  <section class="section section-soft" id="patent">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">특허기술</p>
-        <h2>감지부터 배기까지 하나로 연결된 시스템</h2>
-        <p class="lead">특허의 범위는 개별 제품이 아니라 감지·수신·제어·배기가 연결된 전체 구성입니다.</p>
-      </div>
-
-      <div class="patent-grid">
-        <figure class="patent-figure">
-          <img src="assets/jeil-patent.jpg" alt="특허증 제10-2803770호 멸균기 잔류 유독가스 배출시스템" width="800" height="1131" loading="lazy">
-          <figcaption>특허증 제10-2803770호 · 2025년 4월 등록<span>신청인 주소는 공개용으로 가렸습니다.</span></figcaption>
-        </figure>
-
-        <div class="patent-body">
-          <p class="patent-intro">감지기에서 시작된 신호가 수신부와 제어부를 거쳐 배기팬에 이르기까지, 네 가지 구성을 하나의 흐름으로 묶은 것이 이 특허의 범위입니다.</p>
-          <div class="patent-parts">
-            <article class="part">
-              <span class="part-no">01</span>
-              <h3>감지부</h3>
-              <p>누출원 가까이에 두는 흡입형 가스감지기. 상부와 하부 두 지점에서 시료를 채취합니다.</p>
-            </article>
-            <span class="part-arrow" aria-hidden="true"></span>
-            <article class="part">
-              <span class="part-no">02</span>
-              <h3>수신부</h3>
-              <p>측정 농도(ppm)를 표시하고 경보 신호를 전달합니다.</p>
-            </article>
-            <span class="part-arrow" aria-hidden="true"></span>
-            <article class="part">
-              <span class="part-no">03</span>
-              <h3>제어부</h3>
-              <p>AES 컨트롤러가 기준값 초과를 판단해 배기팬에 작동 신호를 보냅니다.</p>
-            </article>
-            <span class="part-arrow" aria-hidden="true"></span>
-            <article class="part">
-              <span class="part-no">04</span>
-              <h3>배기부</h3>
-              <p>상부·하부 후드에서 흡입한 잔류ㆍ누출 가스를 하나의 배기구로 배출합니다.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 제품 -->
-  <section class="section" id="products">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">취급 품목</p>
-        <h2>제일이 취급하는 품목</h2>
-        <p class="lead">멸균 공정에 필요한 설비와 검증 자재를 한 곳에서 공급합니다.</p>
-      </div>
-
-      <ul class="product-list">
-        <li>
-          <span class="product-no">01</span>
-          <div class="product-main">
-            <h3>멸균 잔류ㆍ누출 유독가스 자동배기장치</h3>
-            <p>멸균기 상·하부의 잔류ㆍ누출 유독가스를 자동 또는 수동으로 배기합니다.</p>
-          </div>
-          <span class="product-tag">AES · 특허등록</span>
-        </li>
-        <li>
-          <span class="product-no">02</span>
-          <div class="product-main">
-            <h3>가스감지기</h3>
-            <p>흡입형 감지기 또는 대기 확산식 감지기로 농도(ppm)를 표시하고 경보를 전달합니다.</p>
-          </div>
-          <span class="product-tag">감지 · 모니터링</span>
-        </li>
-        <li>
-          <span class="product-no">03</span>
-          <div class="product-main">
-            <h3>멸균기</h3>
-            <p>고압증기·에틸렌옥사이드가스·의료용 저온 플라즈마 멸균기를 의료기관과 산업현장에 공급합니다.</p>
-          </div>
-          <span class="product-tag">장비 공급</span>
-        </li>
-        <li>
-          <span class="product-no">04</span>
-          <div class="product-main">
-            <h3>BI · CI · PCD</h3>
-            <p>멸균 결과와 공정 성능을 검증하는 생물학적·화학적 지시제와 시험 장치입니다.</p>
-          </div>
-          <span class="product-tag">멸균 검증</span>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 문의 · 오시는 길 -->
-  <section class="section section-soft" id="contact">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">문의 · 오시는 길</p>
-        <h2>설치 상담과 AS 접수</h2>
-        <p class="lead">전화 또는 이메일로 문의하시면 현장에 맞는 구성을 안내해 드립니다.</p>
-      </div>
-
-      <div class="contact-grid">
-        <div class="contact-col">
-          <dl class="contact-list">
-            <div class="contact-row">
-              <dt aria-label="전화"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></dt>
-              <dd><a href="tel:+82326236233">032-623-6233</a></dd>
-            </div>
-            <div class="contact-row">
-              <dt aria-label="이메일"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5"></rect><path d="M3 6l9 7 9-7"></path></svg></dt>
-              <dd><a href="https://mail.naver.com/write?to=info@jeilss.co.kr" target="_blank" rel="noopener">info@jeilss.co.kr</a></dd>
-            </div>
-          </dl>
-          <p class="contact-hint">상담 시 멸균기 모델과 설치 장소 사진을 준비하시면 더 정확히 안내해 드립니다.</p>
-        </div>
-
-        <div class="contact-col">
-          <h3 class="contact-title">오시는 길</h3>
-          <p class="address">인천 부평구 부평대로 283<br>우림라이온스밸리 A동 B210호 <span>(지하 2층)</span></p>
-          <p class="directions">인천 1호선 갈산역 4번 출구 연결통로에서 경문실용전문학교 방향으로 직진하면 지하 2층, 에스컬레이터 옆입니다.</p>
-          <a class="map-link" href="https://map.naver.com/p/search/%EC%9A%B0%EB%A6%BC%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%8A%A4%EB%B0%B8%EB%A6%AC%20%EC%9D%B8%EC%B2%9C" target="_blank" rel="noopener">지도에서 보기</a>
-        </div>
-      </div>
-
-      <div class="way-maps">
-        <p class="way-title">찾아오시는 길 안내</p>
-        <div class="way-grid">
-          <article class="way-card">
-            <div class="way-head">
-              <span class="way-tag">대중교통</span>
-              <h3>지하철 · 인천 1호선 갈산역</h3>
-            </div>
-            <a class="way-frame" href="assets/way-sub.jpg" target="_blank" rel="noopener" aria-label="지하철로 오시는 길 안내 이미지 크게 보기">
-              <img src="assets/way-sub.jpg" alt="갈산역 개찰구에서 4번 출구로 나와 우림라이온스밸리 연결 입구, 경문실용전문학교 방향을 지나 에스컬레이터 옆 제일 사무실(B210호)까지 이어지는 안내" width="960" height="2052" loading="lazy">
-            </a>
-          </article>
-
-          <article class="way-card">
-            <div class="way-head">
-              <span class="way-tag">자차</span>
-              <h3>주차장 · 우림라이온스밸리 지하 2층</h3>
-            </div>
-            <a class="way-frame" href="assets/way-park.jpg" target="_blank" rel="noopener" aria-label="주차장에서 오시는 길 안내 이미지 크게 보기">
-              <img src="assets/way-park.jpg" alt="우림라이온스밸리 지하 2층 주차장에서 A19 기둥, 기동 A05 주변 주차 후 A동 입구와 보도 정면의 철문을 지나 좌측 에스컬레이터 앞 제일 사무실(B210호)까지 이어지는 안내" width="960" height="2682" loading="lazy">
-            </a>
-          </article>
-        </div>
-        <p class="way-note">※ 안내 이미지는 건물 공개 안내도이며, 길을 찾기 어려우시면 032-623-6233으로 전화 주시면 안내해 드립니다.</p>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div class="footer-brand">
-      <img src="assets/logo.png" alt="" width="264" height="215">
-      <div>
-        <strong>제일<em>멸균안전 전문 기업</em></strong>
-        <span>JEIL STERILIZATION SAFETY</span>
-      </div>
-    </div>
-    <div class="footer-info">
-      <p>인천 부평구 부평대로 283 우림라이온스밸리 A동 B210호 (지하 2층)</p>
-      <p><a href="tel:+82326236233">032-623-6233</a> · <a href="https://mail.naver.com/write?to=info@jeilss.co.kr" target="_blank" rel="noopener">info@jeilss.co.kr</a> · 특허 제10-2803770호</p>
-    </div>
-  </div>
-  <div class="wrap">
-    <p class="copyright">© 2026 제일멸균안전. All rights reserved.</p>
-  </div>
-</footer>
-
-<script src="assets/main.js?v=20261217h" defer></script>
+    <footer>© 제일멸균안전</footer>
+  </main>
 </body>
 </html>
